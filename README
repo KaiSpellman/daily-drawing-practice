@@ -1,0 +1,30 @@
+## Daily Drawing Practice App
+
+A web application for daily drawing practice, featuring categorized reference images and session timers.
+
+## Structure
+- `frontend/` — React app
+- `backend/` — FastAPI backend
+
+---
+
+Use PyCharm not VS Code
+
+Backend Set Up: (NOTE: BACKEND CURRENTLY NOT NEEDED)
+cd backend
+python -m venv venv         # Create virtual environment
+.\venv\Scripts\activate      # Activate (on Windows)
+# Or: source venv/bin/activate (Linux/macOS)
+pip install -r requirements.txt
+uvicorn main:app --reload   # Start the FastAPI server
+
+---
+
+Frontend Set Up:
+cd frontend
+npm install                 # Install dependencies
+npm run dev                 # Start development server
+
+## How To Use
+
+To Use: Select one or more categories in the sidebar, press the next or previous buttons above the image to cycle through available images. You also have the option to select the amount of time and start a timer on the top left to track time spent on each drawing. The timer flashes when it reaches the end.
