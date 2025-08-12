@@ -1,0 +1,40 @@
+# Node.js / React
+node_modules/
+npm-debug.log*
+yarn-error.log*
+dist/
+build/
+
+# React specific
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# FastAPI / Python
+venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.log
+*.env
+*.egg-info/
+*.eggs/
+*.tox/
+.coverage
+.cache
+.pytest_cache/
+.mypy_cache/
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Others
+*.swp
